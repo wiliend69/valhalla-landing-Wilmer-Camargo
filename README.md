@@ -10,8 +10,8 @@ Landing page responsive para presentar servicios de auditoría de software, preg
 
 ## Enlaces
 
-- **Repositorio:** [Agregar enlace al repositorio](#)
-- **Sitio publicado:** [Agregar enlace al sitio](#)
+- **Repositorio:** [https://github.com/wiliend69/valhalla-landing-Wilmer-Camargo](#)
+- **Sitio publicado:** [https://wiliend69.github.io/valhalla-landing-Wilmer-Camargo/](#)
 
 ## Decisiones técnicas
 
